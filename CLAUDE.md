@@ -18,6 +18,7 @@ daytrace is a local command-line time tracker written in Rust. The full spec is 
 5. **Don't add dependencies** beyond those in the spec without asking me. Use `cargo add` to add them.
 6. **Don't commit or push.** I do that myself after reviewing.
 7. If you're unsure what I want, ask one short question instead of guessing.
+8. Never add Co-Authored-By or other attribution lines to commits or PRs.
 
 ## Code style: simple over clever
 
